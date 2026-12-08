@@ -1,0 +1,25 @@
+{
+  "name": "mcp-ai-list-extractor-any-website",
+  "version": "1.0.3",
+  "description": "MCP server for AI List Extractor for Any Website. Extract item lists from public web pages on your own LLM key. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-ai-list-extractor-any-website": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ai-list-extractor-any-website"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
