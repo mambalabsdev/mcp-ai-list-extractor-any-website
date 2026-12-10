@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-ai-list-extractor-any-website"
+        "@mambalabsdev/mcp-ai-list-extractor-any-website@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

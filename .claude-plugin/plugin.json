@@ -1,0 +1,47 @@
+{
+  "name": "mamba-ai-list-extractor-any-website",
+  "displayName": "AI List Extractor for Any Website",
+  "version": "1.0.3",
+  "description": "MCP server for AI List Extractor for Any Website. Extract item lists from public web pages on your own LLM key. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/ai-list-extractor-any-website",
+  "repository": "https://github.com/mambalabsdev/mcp-ai-list-extractor-any-website",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai scraper",
+    "list extraction",
+    "llm",
+    "structured data",
+    "byok"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/ai-list-extractor-any-website",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-ai-list-extractor-any-website/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-ai-list-extractor-any-website": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-ai-list-extractor-any-website@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
