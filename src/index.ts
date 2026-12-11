@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Extract a list from any web page on your own LLM key",
     description:
-      "Give web addresses, a plain words description of one item, and your own OpenAI, Anthropic, Gemini, or Groq key. Returns one row per item, follows next page links, and flags values not found on the page. Pages needing JavaScript or refusing plain requests return a free row. With no key it checks up to 3 addresses for free. Pay per event on Apify, plus your provider bill.",
+      "Give web addresses, a plain words description of one item, and your own OpenAI, Anthropic, Gemini, or Groq key. Returns one row per item, follows next page links, flags values not found on the page, and scores each item by how much the page backs it up (grounded_share, fully_grounded). Pages needing JavaScript or refusing plain requests return a free row. With no key it checks up to 3 addresses for free. Pay per event on Apify, plus your provider bill.",
     annotations: {
       title: "Extract a list from any web page on your own LLM key",
       readOnlyHint: false,

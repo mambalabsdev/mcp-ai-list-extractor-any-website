@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs AI List Extractor for Any Website actor on Apif
 
 ## What it does
 
-Give web addresses, a plain words description of one item, and your own OpenAI, Anthropic, Gemini, or Groq key. The actor reads each page over plain HTTP, sends its text to your model, and returns one row per item, with a check that flags values not found on the page. You pay your provider directly and pay this actor per page. It does not run JavaScript and does not get past a refusal.
+Give web addresses, a plain words description of one item, and your own OpenAI, Anthropic, Gemini, or Groq key. The actor reads each page over plain HTTP, sends its text to your model, and returns one row per item, with a check that flags values not found on the page and a grounding score per item (`grounded_share`, `fully_grounded`). You pay your provider directly and pay this actor per page. It does not run JavaScript and does not get past a refusal.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
